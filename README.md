@@ -4,7 +4,24 @@ Eine eigenständige Web-App zur Erfassung monatlicher Einnahmen und Ausgaben –
 
 ## Starten
 
-Die Datei `index.html` einfach im Browser öffnen (Doppelklick genügt).
+### Per Python (empfohlen)
+
+```bash
+python haushaltskasse.py start     # Server im Hintergrund starten + Browser öffnet sich
+python haushaltskasse.py stop      # Server beenden
+python haushaltskasse.py status    # Status prüfen
+python haushaltskasse.py run       # Server im Vordergrund (Strg+C beendet)
+```
+
+Optionen:
+- `--port PORT` – anderer Port (Standard: 8765)
+- `--no-browser` – beim `start` keinen Browser öffnen
+
+Der Server lauscht nur auf `127.0.0.1` (lokal), es wird nur eine Standard-Python-Installation ohne Zusatzpakete benötigt.
+
+### Direkt im Browser
+
+Alternativ genügt ein Doppelklick auf `index.html`.
 
 ## Funktionen
 
